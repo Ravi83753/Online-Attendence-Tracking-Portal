@@ -1,0 +1,26 @@
+body{
+    font-family:Verdana;
+    font-size:16px;
+}
+label{
+    display: block;
+    text-align: center;
+    font: 10em sans-serif;
+}
+#button-container{
+    display: block;
+    text-align: center;
+}
+.button{
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    background-color: rgb(123, 123, 222);
+    border-radius: 5px;
+    cursor:pointer;
+    transition: background-color 0.25s;
+}
+
+.button:hover{
+    background-color: rgb(20, 20, 86);
+}
